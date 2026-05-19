@@ -1,0 +1,12 @@
+# Environments
+venv/
+__pycache__/
+
+# Datasets and Submissions
+dataset/
+*.json
+*.jsonl
+*.pdf
+
+# Mac System Files
+.DS_Store
